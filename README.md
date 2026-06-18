@@ -1,11 +1,4 @@
-This is the submission by the following students - 
-
-1. SIDDHARTH SASTRI; ID 2023B5A70230H
-2. CHETAN SATSANGI MEDISETTI; ID 2023B5A70451H
-3. SIDDHARTH BAYAPUREDDY; ID 2024A7PS0092H
-4. YASHVARDHAN SINGH; ID 2024A7PS0116H
-
-There are numerous files in this project, each containing numerous helper functions. However, the most important functions corresponding to the tasks in the assignment are as follows -
+There are numerous files in this project, each containing numerous helper functions. However, the most important functions corresponding to important tasks are as follows -
 
 Task 1 - `void infixToPrefix(const char *infix, char *prefix)` from `infixToPrefix.c`
 
